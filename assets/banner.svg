@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <!-- Gradient for background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for title text -->
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#38bdf8;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a855f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ec4899;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for subtitle text -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#94a3b8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#64748b;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Animated gradient for flowing particles -->
+    <linearGradient id="particleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#38bdf8;stop-opacity:0.6" />
+      <stop offset="50%" style="stop-color:#a855f7;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#ec4899;stop-opacity:0.6" />
+    </linearGradient>
+    
+    <!-- Glow filter for text -->
+    <filter id="textGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Animation for floating particles -->
+    <animate id="floatAnim" attributeName="cy" values="150;130;150;170;150" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+    
+    <!-- Animation for orbiting elements -->
+    <animateTransform id="orbitAnim" attributeName="transform" type="rotate" from="0 600 150" to="360 600 150" dur="20s" repeatCount="indefinite"/>
+    
+    <!-- Pulse animation for accent elements -->
+    <animate id="pulseAnim" attributeName="r" values="3;5;3" dur="3s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+    <animate id="pulseOpacity" attributeName="opacity" values="0.3;0.7;0.3" dur="3s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1"/>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Subtle grid pattern -->
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(148,163,184,0.03)" stroke-width="0.5"/>
+  </pattern>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  
+  <!-- Animated floating particles (background decorative elements) -->
+  <g opacity="0.4">
+    <!-- Particle 1 -->
+    <circle cx="100" cy="150" r="4" fill="url(#particleGradient)">
+      <animate attributeName="cy" values="150;120;150;180;150" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="cx" values="100;110;100;90;100" dur="10s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.2;0.6;0.2" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Particle 2 -->
+    <circle cx="250" cy="80" r="3" fill="#38bdf8">
+      <animate attributeName="cy" values="80;60;80;100;80" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.15;0.5;0.15" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Particle 3 -->
+    <circle cx="400" cy="220" r="5" fill="#a855f7">
+      <animate attributeName="cy" values="220;200;220;240;220" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.2;0.55;0.2" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Particle 4 -->
+    <circle cx="550" cy="60" r="2" fill="#ec4899">
+      <animate attributeName="cy" values="60;40;60;80;60" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.1;0.4;0.1" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Particle 5 -->
+    <circle cx="700" cy="180" r="4" fill="#38bdf8">
+      <animate attributeName="cy" values="180;160;180;200;180" dur="8.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.2;0.6;0.2" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Particle 6 -->
+    <circle cx="850" cy="100" r="3" fill="#a855f7">
+      <animate attributeName="cy" values="100;80;100;120;100" dur="7.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.15;0.5;0.15" dur="3.8s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Particle 7 -->
+    <circle cx="1000" cy="200" r="4" fill="#ec4899">
+      <animate attributeName="cy" values="200;180;200;220;200" dur="9.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.2;0.55;0.2" dur="4.8s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Particle 8 -->
+    <circle cx="1100" cy="50" r="2" fill="#38bdf8">
+      <animate attributeName="cy" values="50;30;50;70;50" dur="5.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="opacity" values="0.1;0.4;0.1" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Orbiting accent rings (subtle, behind text) -->
+  <g transform-origin="600 150" opacity="0.15">
+    <circle cx="600" cy="150" r="180" fill="none" stroke="#38bdf8" stroke-width="1" stroke-dasharray="10,20">
+      <animateTransform attributeName="transform" type="rotate" from="0 600 150" to="360 600 150" dur="30s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="150" r="220" fill="none" stroke="#a855f7" stroke-width="0.5" stroke-dasharray="5,15">
+      <animateTransform attributeName="transform" type="rotate" from="360 600 150" to="0 600 150" dur="40s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="150" r="260" fill="none" stroke="#ec4899" stroke-width="0.5" stroke-dasharray="8,25">
+      <animateTransform attributeName="transform" type="rotate" from="0 600 150" to="360 600 150" dur="50s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Flowing wave lines (background decoration) -->
+  <g opacity="0.08">
+    <path d="M0,100 Q300,50 600,100 T1200,100" fill="none" stroke="#38bdf8" stroke-width="2">
+      <animate attributeName="d" values="M0,100 Q300,50 600,100 T1200,100; M0,100 Q300,150 600,100 T1200,100; M0,100 Q300,50 600,100 T1200,100" dur="8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0,200 Q300,250 600,200 T1200,200" fill="none" stroke="#a855f7" stroke-width="1.5">
+      <animate attributeName="d" values="M0,200 Q300,250 600,200 T1200,200; M0,200 Q300,150 600,200 T1200,200; M0,200 Q300,250 600,200 T1200,200" dur="10s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0,150 Q300,100 600,150 T1200,150" fill="none" stroke="#ec4899" stroke-width="1">
+      <animate attributeName="d" values="M0,150 Q300,100 600,150 T1200,150; M0,150 Q300,200 600,150 T1200,150; M0,150 Q300,100 600,150 T1200,150" dur="12s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  
+  <!-- Title - FOREGROUND -->
+  <text x="600" y="135" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="800" fill="url(#titleGradient)" filter="url(#textGlow)" letter-spacing="-0.5px">
+    Awesome Onboarding Workflow Checklists
+  </text>
+  
+  <!-- Subtitle - FOREGROUND -->
+  <text x="600" y="185" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.3px">
+    Curated SaaS &amp; Open-Source Tools for Pre-boarding, Task Automation &amp; Compliance
+  </text>
+  
+  <!-- Accent line under subtitle - FOREGROUND -->
+  <g opacity="0.8">
+    <line x1="500" y1="200" x2="700" y2="200" stroke="url(#titleGradient)" stroke-width="3" stroke-linecap="round">
+      <animate attributeName="x1" values="500;480;500" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="700;720;700" dur="3s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Small decorative badges/labels - FOREGROUND -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="600">
+    <!-- Badge 1 -->
+    <g transform="translate(200, 250)">
+      <rect x="-40" y="-8" width="80" height="18" rx="9" fill="rgba(56,189,248,0.2)" stroke="#38bdf8" stroke-width="1"/>
+      <text x="0" y="3" text-anchor="middle" fill="#38bdf8">SaaS Platforms</text>
+    </g>
+    
+    <!-- Badge 2 -->
+    <g transform="translate(600, 250)">
+      <rect x="-55" y="-8" width="110" height="18" rx="9" fill="rgba(168,85,247,0.2)" stroke="#a855f7" stroke-width="1"/>
+      <text x="0" y="3" text-anchor="middle" fill="#a855f7">Open Source Projects</text>
+    </g>
+    
+    <!-- Badge 3 -->
+    <g transform="translate(1000, 250)">
+      <rect x="-40" y="-8" width="80" height="18" rx="9" fill="rgba(236,72,153,0.2)" stroke="#ec4899" stroke-width="1"/>
+      <text x="0" y="3" text-anchor="middle" fill="#ec4899">HR &amp; Compliance</text>
+    </g>
+  </g>
+  
+  <!-- Sparkle effects near title - FOREGROUND -->
+  <g opacity="0.7">
+    <g transform="translate(380, 110)">
+      <polygon points="0,-4 1,-1 5,-1 2,1 3,5 0,3 -3,5 -2,1 -5,-1 -1,-1" fill="#38bdf8">
+        <animate attributeName="opacity" values="0;1;0" dur="2s" repeatCount="indefinite" begin="0s"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="4s" repeatCount="indefinite"/>
+      </polygon>
+    </g>
+    <g transform="translate(820, 110)">
+      <polygon points="0,-4 1,-1 5,-1 2,1 3,5 0,3 -3,5 -2,1 -5,-1 -1,-1" fill="#a855f7">
+        <animate attributeName="opacity" values="0;1;0" dur="2s" repeatCount="indefinite" begin="1s"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="4s" repeatCount="indefinite"/>
+      </polygon>
+    </g>
+    <g transform="translate(600, 90)">
+      <polygon points="0,-3 0.8,-0.8 3.5,-0.8 1.5,0.8 2,3.5 0,2 -2,3.5 -1.5,0.8 -3.5,-0.8 -0.8,-0.8" fill="#ec4899">
+        <animate attributeName="opacity" values="0;1;0" dur="1.5s" repeatCount="indefinite" begin="0.5s"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="3s" repeatCount="indefinite"/>
+      </polygon>
+    </g>
+  </g>
+  
+  <!-- Version/date label - FOREGROUND -->
+  <text x="1150" y="285" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="500" fill="rgba(148,163,184,0.5)">
+    Updated: Dec 2026
+  </text>
+</svg>

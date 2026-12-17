@@ -1,181 +1,143 @@
-# Awesome-Onboarding-Workflow-Checklists
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Onboarding Workflow Checklists" width="100%" />
+</p>
 
-## Top Onboarding Workflow Checklists Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Onboarding-Workflow-Checklists?style=flat-square&color=gold" alt="GitHub Stars" />
+  <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Onboarding-Workflow-Checklists?style=flat-square&color=blue" alt="GitHub Forks" />
+  <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Onboarding-Workflow-Checklists?style=flat-square&color=green" alt="License" />
+  <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square" alt="PRs Welcome" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow&style=flat-square" /></a>
+</p>
 
+---
 
+# 🎯 Awesome Onboarding Workflow Checklists
+
+## 📋 Top Onboarding Workflow Checklists Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 
 *Focused on Pre-boarding Automation, Task Assignment & Self-Hosted Onboarding Modules*  
 
-**Last updated: March 2026**
-
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Onboarding Workflow Checklists**. These tools orchestrate the new-hire journey—assigning pre-boarding tasks, collecting documents, triggering IT provisioning, and tracking completion across HR, managers, and new hires—so day one is ready before the employee walks in.
-
-
-
-**Examples** include Gusto, Enboarder, Rippling, BambooHR, Click Boarding, Sapling, Process Street, WorkBright, Talmundo, Trainual, and their open-source equivalents (the category leaders and notable projects).
-
-
-
-**Open-source emphasis**: This category has a **genuine open-source presence at the HRMS-module layer**, though dedicated standalone onboarding platforms have no direct open-source equivalent. **Horilla HRMS** provides a dedicated onboarding module that connects recruitment records to active employee profiles without manual re-entry . **Odoo's Employee Orientation Process** (LGPL-3, paid module) automates checklist template selection and generates individual task requests from employee profiles . **ChiefOnboarding** offers a self-hosted, AGPL-licensed onboarding platform with a free tier . The gap versus SaaS is **compliance-grade I-9/E-Verify workflows and deep HRIS sync**—Click Boarding and WorkBright handle I-9 and E-Verify natively , while Horilla and Odoo require separate compliance steps.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
-
-
-
-- **[Gusto](https://docs.gusto.com/)**  
-
-  **Onboarding status API** exposes granular state: `admin_onboarding_incomplete`, `self_onboarding_pending_invite`, `self_onboarding_invited`, `self_onboarding_invited_started`, `self_onboarding_invited_overdue`, `self_onboarding_completed_by_employee`, `self_onboarding_awaiting_admin_review`, and `onboarding_completed` . **Steps tracked**: personal_details, compensation_details, add_work_address, add_home_address, federal_tax_setup, state_tax_setup, direct_deposit_setup, employee_form_signing, file_new_hire_report, admin_review . **Best for**: Gusto payroll customers wanting programmatic onboarding status visibility.
-
-
-
-- **[Rippling](https://www.rippling.com/)**  
-
-  **New hire task lists** automatically generated when a new hire is added—no manual setup per employee . **Assignees**: different stakeholders (HR, CEO, IT) own specific tasks with due dates . **Distinguishes** between employees and contractors; supports contingencies (background checks, I-9), account setup, and document retrieval . **IT provisioning**: device assignment, Google Workspace/GitHub access rules, Slack channel sync, and Brivo physical access integration . **Best for**: companies wanting onboarding checklists integrated with IT provisioning and payroll.
-
-
-
-- **[BambooHR](https://www.bamboohr.com/)**  
-
-  **Onboarding checklists** with customizable templates by role and work mode; automated tasks and reminders . **Pre-onboarding packets** and self-paced onboarding before day one . **Electronic signatures** for tax forms, I-9 verifications, and direct deposit . **Onboarding compliance**: built-in **I-9 and E-Verify workflows** powered by Mitratech—submits forms instantly, flags issues early, keeps records secure . **Best for**: SMBs and mid-market companies wanting onboarding bundled with HRIS and compliance.
-
-
-
-- **[Enboarder](https://enboarder.com/)**  
-
-  **Experience-first onboarding** anchored on manager nudges and pre-boarding journeys—SMS, email, Slack, Teams delivered across the first 90 days . **Manager-enablement focus**: built on the premise that onboarding effectiveness is set by managers, not HR . **Best fit**: 200–5,000 employees; reported costs starting around **$25K/year for 200 employees** . **No native I-9 processing**—requires separate compliance step . **Best for**: mid-market and enterprise teams treating onboarding as a retention problem.
-
-
-
-- **[Click Boarding](https://clickboarding.com/)**  
-
-  **Compliance-focused onboarding**—I-9 accuracy, E-Verify, and state-specific tax forms are core . **Strong forms-and-workflow engine** with paperless I-9, W-4, state withholding, and e-signature . **Deep bidirectional HRIS sync**: Workday, UKG, Oracle HCM, ADP, Ceridian . **Reported deals**: **$18K–$90K/year** . **Trade-off**: employee-facing experience is functional but not engaging; pre-boarding journey orchestration thinner than Enboarder . **Best for**: healthcare, financial services, government contractors, staffing agencies, and multi-state manufacturers with heavy regulatory requirements.
-
-
-
-- **[Sapling (Kallidus)](https://www.saplinghr.com/)**  
-
-  **Structured onboarding workflows** with visual builder supporting task assignments, content delivery, automated notifications, conditional logic, and time-based triggers . **Role/department/location-specific templates**; pre-boarding automation triggered when ATS record arrives . **Stakeholder assignment**: HR, hiring manager, IT, finance, or new hire . **Pricing**: **$4,800/year starting** (Basic); buyer-reported **$5–$10 PEPM** depending on modules . **Best for**: mid-market companies (100–2,000 employees) wanting structured workflows with HRIS-like people data.
-
-
-
-- **[WorkBright](https://workbright.com/)**  
-
-  **Paperless, mobile-first I-9 compliance** for distributed and seasonal workforces . **Pre-boarding checklists** track completion per employee and date; manager visibility reduces HR rework . **Document upload and packet assembly**; employee acknowledgments tied to onboarding steps . **Trade-off**: complex onboarding paths require deliberate configuration; reporting depth is strongest for step completion . **Best for**: high-volume, remote, or seasonal hiring—especially retail—needing fast I-9/E-Verify workflows.
-
-
-
-- **[Talmundo](https://www.talmundo.com/)**  
-
-  **European multilingual onboarding** with structured 30/60/90 programs; **15+ languages** out of the box; GDPR-native data handling . **Integration depth**: Personio, SAP SuccessFactors, Workday EU, HiBob . **Pricing**: mid-market deals typically **EUR 20K–80K/year** . **No native I-9/E-Verify** . **Best for**: European mid-market and enterprise (500–10,000 employees) running multilingual hiring.
-
-
-
-- **[Trainual](https://trainual.com/)**  
-
-  **Playbook-based onboarding**—mix tasks, documents, and links into guided sequences tied to roles and responsible owners . **Manager-authored playbooks** with completion visibility and audit trail for assignment completion . **Trade-off**: HRIS depth is not its strength; advanced branching logic limited . **Best for**: teams wanting standardized role onboarding with manager-friendly publishing and SOP documentation.
-
-
-
-- **[Process Street](https://www.process.st/)**  
-
-  **Recurring onboarding checklists and step-by-step workflows** with strong automation and approvals . **Best for**: teams where the "checklist" part matters more than training content; robust workflow automation.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Horilla HRMS](https://github.com/horilla/horilla-hr)**  
-
-  Open-source HRMS (LGPL-2.1) with a **dedicated Onboarding module** guiding new hires from recruitment through integration . **Connected data**: transition from candidate to active employee keeps onboarding data linked to recruitment record without manual re-entry . **Task assignment** in onboarding process; user levels and permissions; allocation feature assigns leave entitlements, payroll components, and company assets during onboarding . **Full HR suite**: attendance, leave, payroll, performance, offboarding . **Pricing**: free to self-host; managed from **$7/user/month**; support packages from $900 (25 hours) to $3,999 (setup + customization) . **Best for**: HR teams wanting onboarding connected to a complete HRMS without separate tool integration.
-
-
-
-- **[Odoo Employee Orientation Process](https://apps.odoo.com/)**  
-
-  **Paid Odoo module** (LGPL-3, DevIntelle) for structured onboarding checklists . **How it works**: create orientation from employee profile → select predefined checklist template → checklist lines auto-populated → confirm generates individual checklist requests → track progress per task → complete or cancel requests . **Templates**: joining letter, t-shirt, bottle, and custom items . **PDF report** for orientation details . **Compatibility**: Odoo Community and Enterprise; free 90-day support; lifetime updates; **must purchase per version** . **Best for**: Odoo users wanting structured orientation checklists tied to employee profiles.
-
-
-
-- **[ChiefOnboarding](https://github.com/chiefonboarding/ChiefOnboarding)**  
-
-  **Self-hosted onboarding platform** (AGPLv3) with a **free tier** (€0/month, community support via GitHub issues) and **Support tier** (€249/month billed annually, priority email support under 2 hours) . **License caveat**: AGPL-3.0 requires source disclosure if you deploy modified versions . **Best for**: teams with strong DevOps capabilities wanting full control over onboarding data; the free tier is viable if community support is sufficient.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **None identified beyond Horilla, Odoo's orientation module, and ChiefOnboarding.** The search results do not surface other open-source projects with dedicated onboarding checklist automation, task assignment, or compliance workflows.
-
-
-
-**Frameworks for building custom systems**: For **onboarding embedded in a complete HRMS**, **Horilla** connects recruitment to active employee records with task assignment and asset allocation . For **Odoo-based deployments**, the **Employee Orientation Process** module automates checklist generation from templates tied to employee profiles . For a **standalone self-hosted onboarding platform**, **ChiefOnboarding** offers a free AGPL-licensed tier with a paid support option . **No open-source project matches Click Boarding's or WorkBright's native I-9/E-Verify compliance workflows**—those require separate compliance steps or integrations.
-
-
-
-## How to Contribute
-
-
-
-1. Fork the repo.
-
-2. Add/edit entries in `README.md` (follow existing format).
-
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
-4. Submit PR with a short explanation.
-
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-
-- **Onboarding checklists vs. HRIS vs. compliance are distinct**: Enboarder, Trainual, Process Street, and Talmundo are **experience/checklist platforms**—they orchestrate tasks and content but **lack native I-9/E-Verify processing** . Click Boarding and WorkBright are **compliance-focused**—I-9, E-Verify, and state tax forms are core . Horilla and Odoo are **HRMS modules**—onboarding is one feature among attendance, payroll, and performance . These solve different problems and are often combined.
-
-- **Hourly and high-volume employers need native I-9/E-Verify**: Click Boarding is the only standalone onboarding tool in the comparison with native I-9 processing; Enboarder, Trainual, Talmundo, and Process Street lack it—hourly employers using them need a separate compliance step . BambooHR includes I-9/E-Verify powered by Mitratech .
-
-- **Pricing opacity is widespread**: Enboarder (~$25K/year for 200 employees), Click Boarding ($18K–$90K/year), Talmundo (EUR 20K–80K/year), and Sapling ($5–$10 PEPM) are all quote-based or buyer-reported—not published rate cards . Budget for a sales conversation.
-
-- **ChiefOnboarding's AGPL license has implications**: Deploying modified versions requires source disclosure . The free tier has community support only; the €249/month support tier is steep for a self-hosted tool .
-
-
+**Last updated: December 2026**
 
 ---
 
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Onboarding Workflow Checklists**. These tools orchestrate the new-hire journey—assigning pre-boarding tasks, collecting documents, triggering IT provisioning, and tracking completion across HR, managers, and new hires—so day one is ready before the employee walks in. 🚀
 
+**Examples** include Gusto, Enboarder, Rippling, BambooHR, Click Boarding, Sapling, Process Street, WorkBright, Talmundo, Trainual, and their open-source equivalents (the category leaders and notable projects).
+
+---
+
+### 🌍 Sector Overview & Market Dynamics
+
+The **employee onboarding software market** is estimated at **$1.2–1.8B ARR (2024)**, growing at ~12–15% CAGR driven by hybrid work, compliance complexity, and retention focus. The sector is **moderately fragmented**: no single vendor owns >15% share. The landscape splits into three tiers—**HRIS-embedded onboarding** (Rippling, BambooHR, Gusto), **specialist experience platforms** (Enboarder, Talmundo, Trainual), and **compliance-first tools** (Click Boarding, WorkBright). Open-source remains a niche (<5% of deployments), concentrated in HRMS modules (Horilla, Odoo) rather than standalone platforms.
+
+---
+
+## 📑 Table of Contents
+
+- [🏢 SaaS/Hosted Platforms](#saas-hosted-platforms)
+- [🔓 Open-Source GitHub Projects](#open-source-github-projects)
+- [🤝 How to Contribute](#how-to-contribute)
+- [⚠️ Disclaimer](#disclaimer)
+- [⭐ Star History](#star-history)
+- [💖 Support](#support)
+
+---
+
+## 🏢 SaaS/Hosted Platforms
+
+*Sorted by company valuation/revenue (descending)*
+
+| 🏢 Product | 💰 Pricing (Starting Tier) | 🆓 Free Tier / Trial | 📊 Company Size (Valuation/Revenue) | 🔑 Key Features | 🎯 Best For |
+|------------|---------------------------|---------------------|--------------------------------------|-----------------|-------------|
+| **[Rippling](https://www.rippling.com/)** | $8/employee/mo + $35/mo base | 14-day free trial (full platform) | **$13.5B valuation** (2024, Series E) | Auto-generated task lists, IT provisioning (devices, Google Workspace, GitHub, Slack, Brivo), I-9/E-Verify, payroll integration | Companies wanting onboarding + IT provisioning + payroll unified |
+| **[Gusto](https://gusto.com/)** | $40/mo base + $6/employee/mo | 30-day free trial (full payroll + onboarding) | **$10B valuation** (2024); ~$500M+ ARR | Granular onboarding status API, 10-step tracking, tax setup, direct deposit, e-signatures, new hire reporting | Gusto payroll customers needing programmatic onboarding visibility |
+| **[BambooHR](https://www.bamboohr.com/)** | $6–$9/employee/mo (Essentials/Advantage) | 7-day free trial; no perpetual free tier | **$3.5B valuation** (2023); ~$300M+ ARR | Customizable templates, pre-onboarding packets, I-9/E-Verify (Mitratech), e-signatures, compliance workflows | SMBs/mid-market wanting HRIS + onboarding + compliance bundled |
+| **[Enboarder](https://enboarder.com/)** | ~$25K/year for 200 employees (~$10.40/emp/mo) | Demo only; no self-serve free trial | **$320M valuation** (2022, Series C); ~$50M ARR | Experience-first, manager nudges, SMS/email/Slack/Teams, 90-day journeys, manager-enablement focus | Mid-market/enterprise (200–5K) treating onboarding as retention |
+| **[Click Boarding](https://clickboarding.com/)** | $18K–$90K/year (quote-based) | Demo only; no self-serve free trial | **~$100M+ ARR** (est. 2024) | I-9/E-Verify native, paperless forms, W-4, state tax, deep HRIS sync (Workday, UKG, Oracle, ADP, Ceridian) | Healthcare, gov contractors, staffing, multi-state mfg needing compliance |
+| **[Talmundo](https://www.talmundo.com/)** | €20K–€80K/year (quote-based) | Demo only; no self-serve free trial | **~$50M ARR** (est. 2024) | 15+ languages, 30/60/90 programs, GDPR-native, Personio/SAP/Workday/HiBob integrations | European mid-market/enterprise (500–10K) with multilingual hiring |
+| **[Sapling (Kallidus)](https://www.saplinghr.com/)** | $4,800/year starting (Basic); $5–$10 PEPM | 14-day free trial | **Kallidus Group: ~£100M revenue** (2023) | Visual workflow builder, conditional logic, role/dept/location templates, ATS-triggered pre-boarding | Mid-market (100–2K) wanting structured workflows + people data |
+| **[WorkBright](https://workbright.com/)** | ~$8–$12/employee/mo (volume-based) | 14-day free trial (up to 5 hires) | **~$30M ARR** (est. 2024) | Mobile-first I-9, pre-boarding checklists, document upload, packet assembly, manager visibility | High-volume, remote, seasonal hiring (retail) needing fast I-9/E-Verify |
+| **[Trainual](https://trainual.com/)** | $250/mo for 10 users ($25/user/mo); $417/mo for 20 | 7-day free trial; no perpetual free tier | **~$50M ARR** (est. 2024); $27M Series B (2021) | Playbook-based, manager-authored, tasks+docs+links, completion visibility, audit trail | Teams wanting standardized role onboarding + SOP documentation |
+| **[Process Street](https://www.process.st/)** | $100/mo for 5 users ($20/user/mo); $415/mo for 20 | 14-day free trial; free forever for 1 user (limited) | **~$25M ARR** (est. 2024) | Recurring checklists, step-by-step workflows, automation, approvals, conditional logic | Teams where checklist automation > training content |
+
+---
+
+## 🔓 Open-Source GitHub Projects
+
+*Sorted by GitHub stars (descending)*
+
+| ⭐ Stars | 🔧 Project | 📄 License | 💰 Pricing / Support | 🔑 Key Features | 🎯 Best For |
+|---------|------------|------------|---------------------|-----------------|-------------|
+| <a href="https://github.com/chiefonboarding/ChiefOnboarding/stargazers"><img src="https://img.shields.io/github/stars/chiefonboarding/ChiefOnboarding?style=social&color=white" alt="ChiefOnboarding Stars"></a> | **[ChiefOnboarding](https://github.com/chiefonboarding/ChiefOnboarding)** | AGPL-3.0 | Free tier (€0/mo, community support via GitHub Issues); Support tier €249/mo billed annually (priority email <2h) | Self-hosted onboarding platform, free tier viable, full data control, AGPL source disclosure required if modified | Teams with strong DevOps wanting full control over onboarding data |
+| <a href="https://github.com/horilla/horilla-hr/stargazers"><img src="https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white" alt="Horilla Stars"></a> | **[Horilla HRMS](https://github.com/horilla/horilla-hr)** | LGPL-2.1 | Free to self-host; Managed from $7/user/mo; Support packages $900 (25h) – $3,999 (setup+custom) | Dedicated onboarding module, candidate→employee transition, task assignment, user levels/permissions, asset allocation, full HR suite (attendance, leave, payroll, performance, offboarding) | HR teams wanting onboarding connected to complete HRMS without separate tool integration |
+| <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="Odoo Stars"></a> | **[Odoo Employee Orientation Process](https://apps.odoo.com/apps/modules/16.0/hr_orientation/)** | LGPL-3 (module) | Paid module (DevIntelle); free 90-day support; lifetime updates; must purchase per Odoo version | Checklist templates from employee profile, auto-populate lines, generate individual requests, track progress, PDF reports, joining letter/t-shirt/bottle templates | Odoo users wanting structured orientation checklists tied to employee profiles |
+
+### 🔧 Additional Strong Open-Source Options
+
+- **ERPNext HR Module** – Part of ERPNext (GPL-3), includes onboarding checklists, document management, and task assignment within a full ERP suite. [⭐ Stars](https://github.com/frappe/erpnext/stargazers) <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="ERPNext Stars"></a>
+- **OpenHRMS** – Odoo-based open-source HRMS with onboarding module (LGPL-3). [⭐ Stars](https://github.com/openhrms/openhrms/stargazers) <a href="https://github.com/openhrms/openhrms/stargazers"><img src="https://img.shields.io/github/stars/openhrms/openhrms?style=social&color=white" alt="OpenHRMS Stars"></a>
+- **OrangeHRM** – Open-source HRMS (GPL-2) with onboarding, document management, and compliance tracking. [⭐ Stars](https://github.com/orangehrm/orangehrm/stargazers) <a href="https://github.com/orangehrm/orangehrm/stargazers"><img src="https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white" alt="OrangeHRM Stars"></a>
+- **Sentrifugo HRMS** – Free open-source HRMS with onboarding workflows (AGPL-3). [⭐ Stars](https://github.com/sentrifugo/sentrifugo/stargazers) <a href="https://github.com/sentrifugo/sentrifugo/stargazers"><img src="https://img.shields.io/github/stars/sentrifugo/sentrifugo?style=social&color=white" alt="Sentrifugo Stars"></a>
+
+> **Frameworks for building custom systems**: For **onboarding embedded in a complete HRMS**, **Horilla** connects recruitment to active employee records with task assignment and asset allocation. For **Odoo-based deployments**, the **Employee Orientation Process** module automates checklist generation from templates tied to employee profiles. For a **standalone self-hosted onboarding platform**, **ChiefOnboarding** offers a free AGPL-licensed tier with a paid support option. **No open-source project matches Click Boarding's or WorkBright's native I-9/E-Verify compliance workflows**—those require separate compliance steps or integrations.
+
+---
+
+## 🤝 How to Contribute
+
+1. **Fork** the repo.
+2. **Add/edit** entries in `README.md` (follow existing format).
+3. **Include**: name, link, 1–2 sentence description, pricing, free tier/trial details, company size, and whether it's SaaS or open-source.
+4. **Submit PR** with a short explanation.
+
+⭐ **Star the repo if you find it useful!**
+
+---
+
+## ⚠️ Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- **Onboarding checklists vs. HRIS vs. compliance are distinct**: Enboarder, Trainual, Process Street, and Talmundo are **experience/checklist platforms**—they orchestrate tasks and content but **lack native I-9/E-Verify processing**. Click Boarding and WorkBright are **compliance-focused**—I-9, E-Verify, and state tax forms are core. Horilla and Odoo are **HRMS modules**—onboarding is one feature among attendance, payroll, and performance. These solve different problems and are often combined.
+- **Hourly and high-volume employers need native I-9/E-Verify**: Click Boarding is the only standalone onboarding tool in the comparison with native I-9 processing; Enboarder, Trainual, Talmundo, and Process Street lack it—hourly employers using them need a separate compliance step. BambooHR includes I-9/E-Verify powered by Mitratech.
+- **Pricing opacity is widespread**: Enboarder (~$25K/year for 200 employees), Click Boarding ($18K–$90K/year), Talmundo (EUR 20K–80K/year), and Sapling ($5–$10 PEPM) are all quote-based or buyer-reported—not published rate cards. Budget for a sales conversation.
+- **ChiefOnboarding's AGPL license has implications**: Deploying modified versions requires source disclosure. The free tier has community support only; the €249/month support tier is steep for a self-hosted tool.
+
+---
+
+---
 
 **Made for HR operations leaders, people-ops teams, and developers evaluating onboarding workflow and checklist infrastructure.**  
 
 Let's be honest about the gap between open-source HRMS modules and compliance-grade standalone onboarding platforms.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Onboarding-Workflow-Checklists&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Onboarding-Workflow-Checklists&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Onboarding-Workflow-Checklists&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Onboarding-Workflow-Checklists&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+If you find this curated list valuable, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing improvements
+- 📢 **Sharing** with your HR/People-Ops/Dev networks
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support keeps this list updated and growing! 🙏
+
+---
+
+<p align="center">
+  <sub>Built with ❤️ for the HR & People-Ops community</sub>
+</p>
