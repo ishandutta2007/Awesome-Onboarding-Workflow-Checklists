@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-✔-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Onboarding-Workflow-Checklists?style=flat-square&color=gold" alt="GitHub Stars" />
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Onboarding-Workflow-Checklists?style=flat-square&color=gold" alt="GitHub_Stars" />
   <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Onboarding-Workflow-Checklists?style=flat-square&color=blue" alt="GitHub Forks" />
   <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Onboarding-Workflow-Checklists?style=flat-square&color=green" alt="License" />
   <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square" alt="PRs Welcome" />
@@ -70,9 +70,9 @@ The **employee onboarding software market** is estimated at **$1.2–1.8B ARR (2
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending)*
+*Sorted by GitHub_Stars (descending)*
 
-| ⭐ Stars | 🔧 Project | 📄 License | 💰 Pricing / Support | 🔑 Key Features | 🎯 Best For |
+| ⭐ GitHub_Stars | 🔧 Project | 📄 License | 💰 Pricing / Support | 🔑 Key Features | 🎯 Best For |
 |---------|------------|------------|---------------------|-----------------|-------------|
 | <a href="https://github.com/chiefonboarding/ChiefOnboarding/stargazers"><img src="https://img.shields.io/github/stars/chiefonboarding/ChiefOnboarding?style=social&color=white" alt="ChiefOnboarding Stars"></a> | **[ChiefOnboarding](https://github.com/chiefonboarding/ChiefOnboarding)** | AGPL-3.0 | Free tier (€0/mo, community support via GitHub Issues); Support tier €249/mo billed annually (priority email <2h) | Self-hosted onboarding platform, free tier viable, full data control, AGPL source disclosure required if modified | Teams with strong DevOps wanting full control over onboarding data |
 | <a href="https://github.com/horilla/horilla-hr/stargazers"><img src="https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white" alt="Horilla Stars"></a> | **[Horilla HRMS](https://github.com/horilla/horilla-hr)** | LGPL-2.1 | Free to self-host; Managed from $7/user/mo; Support packages $900 (25h) – $3,999 (setup+custom) | Dedicated onboarding module, candidate→employee transition, task assignment, user levels/permissions, asset allocation, full HR suite (attendance, leave, payroll, performance, offboarding) | HR teams wanting onboarding connected to complete HRMS without separate tool integration |
